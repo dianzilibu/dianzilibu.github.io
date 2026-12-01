@@ -3,49 +3,33 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AI电子礼簿 - 智能礼簿管理工具，记录每一份心意</title>
+    <title>AI电子礼簿 — 水墨丹青 · 智能礼簿</title>
     <meta
       name="description"
-      content="AI电子礼簿是一款智能礼簿管理工具，支持AI识别、Excel导出导入、家庭共享、PDF打印等功能，让传统礼尚往来更加便捷高效。"
+      content="AI电子礼簿：支持AI拍照识别（含自定义视觉大模型）、GitHub/Gitee个人私有云同步、纯本地离线二维码家庭共享、Excel导入导出、保存高清相册与传统红底PDF打印。"
     />
     <meta
       name="keywords"
-      content="AI电子礼簿,智能礼簿,AI识别,Excel导出,家庭共享,PDF打印,礼金管理"
+      content="AI电子礼簿,智能礼簿,GitHub同步,Gitee同步,AI识别,自定义视觉大模型,Excel导出,家庭共享,PDF打印"
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="/" />
-    <meta property="og:title" content="AI电子礼簿 - 智能礼簿管理工具" />
-    <meta
-      property="og:description"
-      content="AI电子礼簿是一款智能礼簿管理工具，支持AI识别、Excel导出导入、家庭共享、PDF打印等功能，让传统礼尚往来更加便捷高效。"
-    />
+    <meta property="og:title" content="AI电子礼簿 — 水墨丹青 · 智能礼簿" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="/" />
     <meta property="og:image" content="./images/logo.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="AI电子礼簿 - 智能礼簿管理工具" />
-    <meta
-      name="twitter:description"
-      content="AI电子礼簿是一款智能礼簿管理工具，支持AI识别、Excel导出导入、家庭共享、PDF打印等功能，让传统礼尚往来更加便捷高效。"
-    />
-    <meta name="twitter:image" content="./images/logo.png" />
     <link rel="stylesheet" href="./styles/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;600;700;900&display=swap"
       rel="stylesheet"
     />
     <!-- Google tag (gtag.js) -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-2F7Z2Y045S"
-    ></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2F7Z2Y045S"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
+      function gtag() { dataLayer.push(arguments); }
       gtag("js", new Date());
-
       gtag("config", "G-2F7Z2Y045S");
     </script>
     <!-- Baidu Analytics -->
@@ -60,527 +44,308 @@
     </script>
   </head>
   <body>
-    <nav class="navbar">
-      <div class="nav-container">
-        <div class="nav-logo">
-          <img src="./images/logo.png" alt="AI电子礼簿" class="logo-image" />
-          <span class="logo-text">AI电子礼簿</span>
-        </div>
-        <ul class="nav-menu">
-          <li><a href="#hero">首页</a></li>
-          <li><a href="#features">功能</a></li>
-          <li><a href="#pdf-showcase">PDF展示</a></li>
-          <li><a href="#ai">AI识别</a></li>
-          <li><a href="#download">下载</a></li>
-        </ul>
-        <a href="#download" class="nav-btn">立即体验</a>
+    <!-- 极简一字墨线导航 -->
+    <header class="nav" id="navbar">
+      <div class="nav-inner">
+        <a href="#top" class="brand">
+          <span class="brand-mark">礼</span>
+          <span class="brand-title">AI电子礼簿</span>
+        </a>
+        <nav class="nav-links">
+          <a href="#ai">识簿</a>
+          <a href="#cloud">私有云</a>
+          <a href="#share">共享</a>
+          <a href="#ledger">礼簿</a>
+          <a href="#more">导出与印制</a>
+          <a href="#privacy">隐私</a>
+        </nav>
+        <a href="#qrcode" class="nav-cta">扫码启卷</a>
       </div>
-    </nav>
+    </header>
 
-    <section id="hero" class="hero">
-      <div class="hero-bg">
-        <img
-          src="./images/pic.png"
-          alt="AI扫描礼簿 - 智能礼簿管理工具"
-          class="hero-bg-image"
-        />
-        <div class="hero-overlay"></div>
+    <!-- 序幕：纯水墨留白全屏首屏（零卡片、零手机堆砌） -->
+    <section id="top" class="hero">
+      <div class="hero-ink-bg" id="heroParallax">
+        <img src="./images/shanshui-hero.jpg" alt="水墨远山" class="hero-ink-img" />
+        <div class="hero-wash"></div>
       </div>
-      <div class="hero-content">
-        <h1 class="hero-title">
-          <span class="title-line title-line-1">AI电子礼簿</span>
-          <span class="title-line title-line-2"
-            >智能礼簿管理工具 - 记录每一份心意</span
-          >
-        </h1>
-        <p class="hero-subtitle">
-          AI电子礼簿，支持AI识别、Excel导出导入、家庭共享、PDF打印等功能，让传统礼尚往来更加便捷高效
-        </p>
-        <div class="hero-cta">
-          <a href="#download" class="btn btn-primary">
-            <span>开始使用</span>
-            <svg
-              class="btn-arrow"
-              width="20"
-              height="20"
-              viewBox="0 0 20 20"
-              fill="none"
-            >
-              <path
-                d="M7 4L13 10L7 16"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
-          </a>
-        </div>
-        <div class="hero-qr">
-          <div class="qr-container" data-aos="zoom-in">
-            <img
-              src="./images/qrcode.jpg"
-              alt="AI电子礼簿小程序二维码 - 智能礼簿管理工具"
-              class="qr-image"
-            />
-            <p class="qr-text">微信扫一扫</p>
-            <p class="qr-subtext">立即体验AI电子礼簿</p>
-          </div>
-        </div>
-      </div>
-      <div class="scroll-indicator">
-        <div class="scroll-line"></div>
-        <span>向下滚动</span>
-      </div>
-    </section>
 
-    <section id="features" class="features">
-      <div class="container">
-        <div class="section-intro">
-          <span class="section-label">功能特色</span>
-          <h2 class="section-title">强大功能<br />简单易用</h2>
-          <p class="section-desc">
-            每一个功能都经过精心设计，只为给你最好的使用体验
+      <div class="hero-canvas">
+        <div class="hero-left">
+          <p class="hero-epigraph">一纸宣素 · 岁岁有记</p>
+          <p class="hero-lead">
+            以水墨之简，纳人情之厚。<br />
+            支持 AI 拍照识簿与自定义视觉大模型、<br />
+            GitHub / Gitee 个人私有云同步、纯本地离线二维码共享与传统红底礼簿印制。
           </p>
-        </div>
-
-        <div class="feature-group" data-aos="fade-up">
-          <div class="feature-group-header">
-            <div class="feature-group-icon">🤖</div>
-            <div class="feature-group-info">
-              <h3 class="feature-group-title">AI智能识别</h3>
-              <p class="feature-group-desc">
-                拍照即可自动识别姓名和金额，准确率高达99%
-              </p>
-            </div>
-          </div>
-          <div class="feature-group-images">
-            <div class="feature-image-card">
-              <img
-                src="./images/ai-scan.png"
-                alt="AI扫描识别 - 智能礼簿管理工具"
-              />
-              <div class="image-label">拍照识别</div>
-            </div>
-            <div class="feature-arrow">→</div>
-            <div class="feature-image-card">
-              <img
-                src="./images/ai-scan-result.png"
-                alt="AI识别结果 - 智能礼簿管理工具"
-              />
-              <div class="image-label">识别结果</div>
-            </div>
+          <div class="hero-links">
+            <a href="#qrcode" class="link-seal">微信扫码启卷</a>
+            <a href="#ai" class="link-ink">向下展卷 ↓</a>
           </div>
         </div>
 
-        <div class="feature-group" data-aos="fade-up" data-aos-delay="100">
-          <div class="feature-group-header">
-            <div class="feature-group-icon">📊</div>
-            <div class="feature-group-info">
-              <h3 class="feature-group-title">导出Excel</h3>
-              <p class="feature-group-desc">
-                支持导出Excel表格，方便备份和打印
-              </p>
-            </div>
+        <div class="hero-right">
+          <div class="vertical-title-block">
+            <h1 class="vertical-title">电子礼簿</h1>
+            <span class="vertical-seal">岁记</span>
           </div>
-          <div class="feature-group-images">
-            <div class="feature-image-card">
-              <img
-                src="./images/excel-export.png"
-                alt="Excel导出功能 - 智能礼簿管理工具"
-              />
-              <div class="image-label">导出操作</div>
-            </div>
-            <div class="feature-arrow">→</div>
-            <div class="feature-image-card">
-              <img
-                src="./images/excel-export-reault.png"
-                alt="Excel导出结果 - 智能礼簿管理工具"
-              />
-              <div class="image-label">导出结果</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="feature-group" data-aos="fade-up" data-aos-delay="200">
-          <div class="feature-group-header">
-            <div class="feature-group-icon">📥</div>
-            <div class="feature-group-info">
-              <h3 class="feature-group-title">导入Excel</h3>
-              <p class="feature-group-desc">
-                支持从Excel文件导入礼簿数据，快速迁移
-              </p>
-            </div>
-          </div>
-          <div class="feature-group-images">
-            <div class="feature-image-card">
-              <img
-                src="./images/excel-import.png"
-                alt="Excel导入功能 - 智能礼簿管理工具"
-              />
-              <div class="image-label">导入操作</div>
-            </div>
-            <div class="feature-arrow">→</div>
-            <div class="feature-image-card">
-              <img
-                src="./images/excel-import-result.png"
-                alt="Excel导入结果 - 智能礼簿管理工具"
-              />
-              <div class="image-label">导入结果</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="feature-group" data-aos="fade-up" data-aos-delay="300">
-          <div class="feature-group-header">
-            <div class="feature-group-icon">👨‍👩‍👧‍👦</div>
-            <div class="feature-group-info">
-              <h3 class="feature-group-title">家庭共享</h3>
-              <p class="feature-group-desc">
-                支持多用户共享礼簿，家庭成员共同管理
-              </p>
-            </div>
-          </div>
-          <div class="feature-group-images">
-            <div class="feature-image-card">
-              <img
-                src="./images/vip-family-share.png"
-                alt="家庭共享功能 - 智能礼簿管理工具"
-              />
-              <div class="image-label">共享设置</div>
-            </div>
-            <div class="feature-arrow">→</div>
-            <div class="feature-image-card">
-              <img
-                src="./images/vip-family-share-result.png"
-                alt="家庭共享成员 - 智能礼簿管理工具"
-              />
-              <div class="image-label">共享成员</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="single-features">
-          <div class="single-feature-card" data-aos="flip-left">
-            <div class="single-feature-icon">📋</div>
-            <h3 class="single-feature-title">表格视图</h3>
-            <p class="single-feature-desc">以表格形式查看礼簿记录</p>
-            <div class="single-feature-image">
-              <img
-                src="./images/home-git-book.png"
-                alt="表格视图 - 智能礼簿管理工具"
-              />
-            </div>
-          </div>
-          <div
-            class="single-feature-card"
-            data-aos="flip-left"
-            data-aos-delay="100"
-          >
-            <div class="single-feature-icon">🖨️</div>
-            <h3 class="single-feature-title">打印礼簿</h3>
-            <p class="single-feature-desc">支持导出PDF格式打印</p>
-            <div class="single-feature-image">
-              <img
-                src="./images/print-git-book.png"
-                alt="打印礼簿 - 智能礼簿管理工具"
-              />
-            </div>
-          </div>
-          <div
-            class="single-feature-card"
-            data-aos="flip-left"
-            data-aos-delay="200"
-          >
-            <div class="single-feature-icon">💾</div>
-            <h3 class="single-feature-title">保存相册</h3>
-            <p class="single-feature-desc">保存礼簿页面为图片</p>
-            <div class="single-feature-image">
-              <img
-                src="./images/save-photo.png"
-                alt="保存相册 - 智能礼簿管理工具"
-              />
-            </div>
-          </div>
-          <div
-            class="single-feature-card"
-            data-aos="flip-left"
-            data-aos-delay="300"
-          >
-            <div class="single-feature-icon">👤</div>
-            <h3 class="single-feature-title">个人中心</h3>
-            <p class="single-feature-desc">管理个人信息和设置</p>
-            <div class="single-feature-image">
-              <img src="./images/my.png" alt="个人中心 - 智能礼簿管理工具" />
-            </div>
-          </div>
+          <p class="vertical-poem">山水有情 · 墨记千秋</p>
         </div>
       </div>
     </section>
 
-    <section id="pdf-showcase" class="pdf-showcase">
-      <div class="container">
-        <div class="section-intro center">
-          <span class="section-label">PDF礼簿展示</span>
-          <h2 class="section-title">专业礼簿打印</h2>
-          <p class="section-desc">支持导出精美PDF礼簿，保留传统记录方式</p>
-        </div>
-        <div class="pdf-embed-grid">
-          <div class="pdf-embed-card" data-aos="zoom-in">
-            <div class="pdf-embed-header">
-              <h3 class="pdf-embed-title">张三婚礼礼簿</h3>
-              <div class="pdf-embed-tags">
-                <span class="pdf-tag">婚礼</span>
-                <span class="pdf-tag">PDF格式</span>
-              </div>
-            </div>
-            <div class="pdf-embed-container">
-              <embed
-                src="./assets/张三婚礼礼簿.pdf"
-                type="application/pdf"
-                width="100%"
-                height="100%"
-              />
-            </div>
-            <div class="pdf-embed-footer">
-              <p>婚礼礼簿示例，记录宾客礼金信息</p>
-            </div>
+    <!-- 卷壹：AI 拍照识簿（含自定义视觉大模型） -->
+    <section id="ai" class="exhibit reveal">
+      <div class="exhibit-inner">
+        <div class="exhibit-text">
+          <div class="chapter-meta">
+            <span class="chapter-num">壹</span>
+            <span class="chapter-tag">丹青识字</span>
           </div>
-          <div class="pdf-embed-card" data-aos="zoom-in" data-aos-delay="200">
-            <div class="pdf-embed-header">
-              <h3 class="pdf-embed-title">李思葬礼礼簿</h3>
-              <div class="pdf-embed-tags">
-                <span class="pdf-tag">白事</span>
-                <span class="pdf-tag">PDF格式</span>
-              </div>
-            </div>
-            <div class="pdf-embed-container">
-              <embed
-                src="./assets/李思葬礼礼簿.pdf"
-                type="application/pdf"
-                width="100%"
-                height="100%"
-              />
-            </div>
-            <div class="pdf-embed-footer">
-              <p>葬礼礼簿示例，庄重记录礼金信息</p>
-            </div>
-          </div>
-        </div>
-        <div class="pdf-features">
-          <div class="pdf-feature-item" data-aos="flip-left">
-            <div class="pdf-feature-icon">🎨</div>
-            <div class="pdf-feature-content">
-              <h4>精美排版</h4>
-              <p>专业设计的礼簿模板</p>
-            </div>
-          </div>
-          <div
-            class="pdf-feature-item"
-            data-aos="flip-left"
-            data-aos-delay="100"
-          >
-            <div class="pdf-feature-icon">🖨️</div>
-            <div class="pdf-feature-content">
-              <h4>直接打印</h4>
-              <p>支持打印成实体礼簿</p>
-            </div>
-          </div>
-          <div
-            class="pdf-feature-item"
-            data-aos="flip-left"
-            data-aos-delay="200"
-          >
-            <div class="pdf-feature-icon">📱</div>
-            <div class="pdf-feature-content">
-              <h4>多端查看</h4>
-              <p>手机电脑均可查看</p>
-            </div>
-          </div>
-          <div
-            class="pdf-feature-item"
-            data-aos="flip-left"
-            data-aos-delay="300"
-          >
-            <div class="pdf-feature-icon">💾</div>
-            <div class="pdf-feature-content">
-              <h4>永久保存</h4>
-              <p>PDF格式方便存档</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="ai" class="ai-section">
-      <div class="container">
-        <div class="section-intro">
-          <span class="section-label">AI技术</span>
-          <h2 class="section-title">智能识别<br />精准高效</h2>
-          <p class="section-desc">先进的AI技术，让礼簿记录变得前所未有的简单</p>
-        </div>
-        <div class="ai-showcase">
-          <div class="ai-phone" data-aos="fade-right">
-            <div class="ai-phone-frame">
-              <img
-                src="./images/ai-scan-result.png"
-                alt="AI识别结果 - 智能礼簿管理工具"
-                class="ai-image"
-              />
-            </div>
-          </div>
-          <div class="ai-features">
-            <div class="ai-feature-item" data-aos="fade-left">
-              <div class="ai-feature-icon">⚡</div>
-              <div class="ai-feature-content">
-                <h4>极速识别</h4>
-                <p>0.5秒内完成识别</p>
-              </div>
-            </div>
-            <div
-              class="ai-feature-item"
-              data-aos="fade-left"
-              data-aos-delay="100"
-            >
-              <div class="ai-feature-icon">🎯</div>
-              <div class="ai-feature-content">
-                <h4>精准识别</h4>
-                <p>准确率高达99%</p>
-              </div>
-            </div>
-            <div
-              class="ai-feature-item"
-              data-aos="fade-left"
-              data-aos-delay="200"
-            >
-              <div class="ai-feature-icon">📱</div>
-              <div class="ai-feature-content">
-                <h4>批量处理</h4>
-                <p>一次识别多条记录</p>
-              </div>
-            </div>
-            <div
-              class="ai-feature-item"
-              data-aos="fade-left"
-              data-aos-delay="300"
-            >
-              <div class="ai-feature-icon">🔒</div>
-              <div class="ai-feature-content">
-                <h4>隐私保护</h4>
-                <p>数据本地处理</p>
-              </div>
-            </div>
-            <div
-              class="ai-feature-item"
-              data-aos="fade-left"
-              data-aos-delay="400"
-            >
-              <div class="ai-feature-icon">💡</div>
-              <div class="ai-feature-content">
-                <h4>智能校正</h4>
-                <p>自动修正识别误差</p>
-              </div>
-            </div>
-            <div
-              class="ai-feature-item"
-              data-aos="fade-left"
-              data-aos-delay="500"
-            >
-              <div class="ai-feature-icon">📊</div>
-              <div class="ai-feature-content">
-                <h4>数据统计</h4>
-                <p>实时分析礼簿数据</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="download" class="download">
-      <div class="download-bg">
-        <div class="floating-shapes">
-          <div class="shape shape-1"></div>
-          <div class="shape shape-2"></div>
-          <div class="shape shape-3"></div>
-        </div>
-      </div>
-      <div class="container">
-        <div class="download-content">
-          <h2 class="download-title">立即开始使用</h2>
-          <p class="download-desc">
-            微信扫码或搜索"AI电子礼簿"小程序<br />开启智能礼簿管理之旅
+          <h2>拍照识簿<br />亦支持自有视觉大模型</h2>
+          <p>
+            对准手写纸质礼簿一拍，自动识别宾客姓名、礼金与备注，重复项即时标红。既可直接用内置模型，也可填入您自己的 OpenAI 兼容视觉大模型接口，照片直连个人端点，不经中转。
           </p>
-          <div class="download-features">
-            <div class="download-feature" data-aos="zoom-in">
-              <span class="check-icon">✓</span>
-              <span>完全免费</span>
-            </div>
-            <div
-              class="download-feature"
-              data-aos="zoom-in"
-              data-aos-delay="100"
-            >
-              <span class="check-icon">✓</span>
-              <span>无需下载APP</span>
-            </div>
-            <div
-              class="download-feature"
-              data-aos="zoom-in"
-              data-aos-delay="200"
-            >
-              <span class="check-icon">✓</span>
-              <span>数据安全可靠</span>
-            </div>
-            <div
-              class="download-feature"
-              data-aos="zoom-in"
-              data-aos-delay="300"
-            >
-              <span class="check-icon">✓</span>
-              <span>AI智能识别</span>
-            </div>
-            <div
-              class="download-feature"
-              data-aos="zoom-in"
-              data-aos-delay="400"
-            >
-              <span class="check-icon">✓</span>
-              <span>多平台支持</span>
+          <div class="ink-list">
+            <span>手写楷行与数字混合识别</span>
+            <span>支持自定义 Base URL / API Key / Model</span>
+            <span>识别结果逐条勾选、修订与去重</span>
+          </div>
+        </div>
+        <div class="exhibit-screens">
+          <figure class="screen-shot">
+            <img src="./images/ai-scan.png" alt="AI拍照识别界面" loading="lazy" />
+            <figcaption>拍照取景与模型配置</figcaption>
+          </figure>
+          <figure class="screen-shot offset">
+            <img src="./images/ai-scan-result.jpg" alt="AI识别结果核对" loading="lazy" />
+            <figcaption>批量提取与逐条核对</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 卷贰：GitHub / Gitee 私有云端同步 -->
+    <section id="cloud" class="exhibit alt reveal">
+      <div class="exhibit-inner reverse">
+        <div class="exhibit-text">
+          <div class="chapter-meta">
+            <span class="chapter-num">贰</span>
+            <span class="chapter-tag">私有藏阁</span>
+          </div>
+          <h2>GitHub 与 Gitee<br />个人私有仓库双向同步</h2>
+          <p>
+            告别第三方云服务绑定。直接绑定您的个人私有代码仓库，支持 Gitee 仓库级最小权限私人令牌；本地与云端随时切换，换机重装一键完整恢复。
+          </p>
+          <div class="ink-list">
+            <span>本地存储与私有云端自由切换</span>
+            <span>支持 GitHub PAT 与 Gitee 仓库级令牌</span>
+            <span>多端冲突直观预览，自主择留</span>
+          </div>
+        </div>
+        <div class="exhibit-screens">
+          <figure class="screen-shot">
+            <img src="./images/cloud-config.jpg" alt="云端私有仓库配置" loading="lazy" />
+            <figcaption>双平台私有仓库绑定</figcaption>
+          </figure>
+          <figure class="screen-shot offset">
+            <img src="./images/my.png" alt="个人中心与存储切换" loading="lazy" />
+            <figcaption>总览统计与存储模式</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 卷叁：家庭全量离线二维码共享 -->
+    <section id="share" class="exhibit reveal">
+      <div class="exhibit-inner">
+        <div class="exhibit-text">
+          <div class="chapter-meta">
+            <span class="chapter-num">叁</span>
+            <span class="chapter-tag">咫尺相传</span>
+          </div>
+          <h2>纯本地离线二维码<br />家人一扫全量同步</h2>
+          <p>
+            小程序直接在本地生成共享二维码，全程不经过任何开发者服务器。家人打开小程序扫一扫，即可同步全部礼簿与历史往来，共同记账、随时查账。
+          </p>
+          <div class="ink-list">
+            <span>纯前端本地绘制二维码，零服务器中转</span>
+            <span>一码同步全量礼簿与历史明细</span>
+            <span>支持面对面扫码与口令粘贴双方式</span>
+          </div>
+        </div>
+        <div class="exhibit-screens">
+          <figure class="screen-shot">
+            <img src="./images/family-share.jpg" alt="家庭全量共享二维码" loading="lazy" />
+            <figcaption>本地离线生成共享码</figcaption>
+          </figure>
+          <figure class="screen-shot offset">
+            <img src="./images/family-share-result.jpg" alt="扫码接收礼簿" loading="lazy" />
+            <figcaption>家人扫码一键全量导入</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 卷肆：礼簿视图与汇总 -->
+    <section id="ledger" class="exhibit alt reveal">
+      <div class="exhibit-inner reverse">
+        <div class="exhibit-text">
+          <div class="chapter-meta">
+            <span class="chapter-num">肆</span>
+            <span class="chapter-tag">分册归档</span>
+          </div>
+          <h2>多事由分册立簿<br />总额笔数一目了然</h2>
+          <p>
+            婚礼、满月、寿宴、白事各自成册。每本自动统计礼金总额与宾客笔数，支持按姓名、备注即时检索，亦可一键切换传统红底电子礼簿沉浸翻阅。
+          </p>
+          <div class="ink-list">
+            <span>自动汇总总金额与记录笔数</span>
+            <span>按宾客姓名与礼品备注即时检索</span>
+            <span>内置传统竖排电子礼簿翻阅模式</span>
+          </div>
+        </div>
+        <div class="exhibit-screens">
+          <figure class="screen-shot">
+            <img src="./images/home.png" alt="礼簿首页列表" loading="lazy" />
+            <figcaption>多事由分册管理</figcaption>
+          </figure>
+          <figure class="screen-shot offset">
+            <img src="./images/home-result.png" alt="礼簿详情与汇总" loading="lazy" />
+            <figcaption>自动汇总与宾客明细</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 卷伍：Excel 导入导出、保存相册与传统红底 PDF 打印 -->
+    <section id="more" class="gallery-section reveal">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="chapter-num">伍</span>
+          <div>
+            <h2>导入导出 · 相册长图 · 传统红底印制</h2>
+            <p class="section-sub">从电子归档到纸质成册，覆盖礼簿全生命周期。</p>
+          </div>
+        </div>
+
+        <div class="gallery-row">
+          <figure class="gallery-item">
+            <img src="./images/excel-export.png" alt="Excel导出选择" loading="lazy" />
+            <figcaption>
+              <strong>Excel 一键导出</strong>
+              <span>多册批量导出标准 `.xlsx`，直接转发对账</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="./images/excel-import.png" alt="Excel批量导入" loading="lazy" />
+            <figcaption>
+              <strong>Excel 批量导入</strong>
+              <span>从微信导入历史表格，自动核对去重</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="./images/save-photo.png" alt="保存高清长图到相册" loading="lazy" />
+            <figcaption>
+              <strong>高清长图存相册</strong>
+              <span>整本礼簿渲染为中式长图，永久留念</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="./images/print-git-book.jpg" alt="传统红底PDF打印" loading="lazy" />
+            <figcaption>
+              <strong>红底 PDF 礼簿打印</strong>
+              <span>自动转中文大写金额，直接送印装订成册</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 唯一横屏特展：传统电子礼簿 & PDF 实体样张 -->
+        <div class="ebook-spread">
+          <div class="ebook-info">
+            <span class="chapter-tag">古韵翻阅 · 实体印制</span>
+            <h3>沉浸式电子礼簿与 PDF 样张</h3>
+            <p>
+              横屏还原传统朱丝栏竖排手写礼簿韵味，自动将每笔礼金转为传统汉字大写（如「陆佰元整」）。支持一键导出高清 PDF 实体礼簿，红事喜庆、白事庄重，直接送印装订成册。
+            </p>
+            <div class="pdf-samples">
+              <a class="pdf-sample-link wedding" href="./assets/%E5%BC%A0%E4%B8%89%E5%A9%9A%E7%A4%BC%E7%A4%BC%E7%B0%BF.pdf" target="_blank" rel="noopener">
+                <span class="sample-seal red">喜</span>
+                <span class="sample-text">
+                  <strong>张三婚礼礼簿.pdf</strong>
+                  <em>红事传统排版样张 · 在线预览 ↗</em>
+                </span>
+              </a>
+              <a class="pdf-sample-link funeral" href="./assets/%E6%9D%8E%E6%80%9D%E8%91%AC%E7%A4%BC%E7%A4%BC%E7%B0%BF.pdf" target="_blank" rel="noopener">
+                <span class="sample-seal ink">奠</span>
+                <span class="sample-text">
+                  <strong>李思葬礼礼簿.pdf</strong>
+                  <em>白事素雅排版样张 · 在线预览 ↗</em>
+                </span>
+              </a>
             </div>
           </div>
-          <div class="download-qr">
-            <div class="qr-container" data-aos="zoom-in">
-              <img
-                src="./images/qrcode.jpg"
-                alt="AI电子礼簿小程序二维码 - 智能礼簿管理工具"
-                class="qr-image"
-              />
-              <p class="qr-text">微信扫一扫</p>
-              <p class="qr-subtext">立即体验AI电子礼簿</p>
-            </div>
+          <div class="ebook-image-wrap">
+            <img src="./images/home-git-book.png" alt="传统电子礼簿视图" loading="lazy" />
           </div>
         </div>
       </div>
     </section>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="footer-content">
-          <div class="footer-brand">
-            <img
-              src="./images/logo.png"
-              alt="AI电子礼簿"
-              class="footer-logo-image"
-            />
-            <span class="footer-name">AI电子礼簿</span>
+    <!-- 卷陆：朱丝栏隐私架构 -->
+    <section id="privacy" class="privacy-section reveal">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="chapter-num">陆</span>
+          <div>
+            <h2>墨守清白 · 三重隐私底线</h2>
+            <p class="section-sub">人情往来是最私密的家族档案，数据始终只属于您。</p>
           </div>
-          <p class="footer-copyright">
-            © <span id="current-year"></span> AI电子礼簿管理 · 记录每一份心意
-          </p>
+        </div>
+
+        <div class="ink-columns">
+          <div class="ink-col">
+            <span class="col-index">01</span>
+            <h3>零开发者服务器留存</h3>
+            <p>默认纯本地缓存，不设中心数据库，不收集、不窥探任何一笔人情明细。</p>
+          </div>
+          <div class="ink-col">
+            <span class="col-index">02</span>
+            <h3>私有仓库完全自主</h3>
+            <p>开启云同步时直连写入您自己的 GitHub / Gitee 私有库，随时导出或解绑。</p>
+          </div>
+          <div class="ink-col">
+            <span class="col-index">03</span>
+            <h3>自有 AI 接口直连</h3>
+            <p>支持填入个人视觉大模型密钥，照片直发模型端，彻底省去中间环节。</p>
+          </div>
         </div>
       </div>
-    </footer>
+    </section>
+
+    <!-- 尾跋：水墨远山与扫码启卷 -->
+    <section id="qrcode" class="epilogue">
+      <div class="epilogue-ink">
+        <img src="./images/shanshui-hero.jpg" alt="" class="epilogue-ink-img" />
+        <div class="epilogue-wash"></div>
+      </div>
+
+      <div class="epilogue-body reveal">
+        <span class="vertical-seal small">启卷</span>
+        <h2>微信扫码，即刻展卷</h2>
+        <p>无需下载 App，免费使用全部核心功能</p>
+        <div class="qr-box">
+          <img src="./images/qrcode.jpg" alt="AI电子礼簿微信小程序码" />
+        </div>
+        <footer class="footer">
+          <span>AI电子礼簿 · 岁岁人情有记</span>
+          <span>© 2026</span>
+        </footer>
+      </div>
+    </section>
 
     <script src="./scripts/script.js"></script>
   </body>
